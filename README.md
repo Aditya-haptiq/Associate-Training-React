@@ -7,32 +7,19 @@ This is a fully functional React-based clothing e-commerce website built using V
 🚀 Features Implemented
 
 🔐 Authentication
-✅ Login / Logout functionality
-✅ Conditional rendering based on authentication
-✅ Create Account option if user is not registered
+Login / Logout functionality, Conditional rendering based on authentication, Create Account option if user is not registered
 
 🛒 Shopping Cart
-✅ Add to cart
-✅ Remove from cart
-✅ Update quantity in cart
-✅ Cart persists via localStorage
+Add to cart, Remove from cart, Update quantity in cart, Cart persists via localStorage
 
 ❤️ Wishlist
-✅ Add to wishlist (heart icon)
-✅ Remove from wishlist
-✅ Wishlist icon updates in Navbar
+ Add to wishlist (heart icon),Remove from wishlist, Wishlist icon updates in Navbar
 
 🛍️ Product Listing
-✅ All products fetched via Fake Store API
-✅ Card layout with image, title, price, size, and category
-✅ Sorting: Low to High / High to Low
-✅ Product detail page: Shows individual product info including sizes
-✅ Proceed to Checkout button redirects to checkout page
+ All products fetched via Fake Store API,  Card layout with image, title, price, size, and category,Sorting: Low to High / High to Low,Product detail page: Shows individual product info including sizes, Proceed to Checkout button redirects to checkout page
 
 📦 Product Details
-✅ Dynamic route rendering for each product
-✅ Fetched using product ID from API
+Dynamic route rendering for each product, Fetched using product ID from API
 
 🔄 Filters and Sorting
-✅ Price-based sorting: Low ➡️ High, High ➡️ Low
-✅ Filter and sort components included in Product page
+ Price-based sorting: Low ➡️ High, High ➡️ Low, Filter and sort components included in Product page

@@ -1,12 +1,38 @@
-# React + Vite
+🛍️ React Clothing E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 Overview
 
-Currently, two official plugins are available:
+This is a fully functional React-based clothing e-commerce website built using Vite, Redux Toolkit, and React Router DOM. It is designed to apply both basic and advanced React concepts in a real-world project. The app simulates a complete front-end shopping experience — from browsing products to managing a cart and wishlist, with authentication and conditional UI rendering.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features Implemented
 
-## Expanding the ESLint configuration
+🔐 Authentication
+✅ Login / Logout functionality
+✅ Conditional rendering based on authentication
+✅ Create Account option if user is not registered
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛒 Shopping Cart
+✅ Add to cart
+✅ Remove from cart
+✅ Update quantity in cart
+✅ Cart persists via localStorage
+
+❤️ Wishlist
+✅ Add to wishlist (heart icon)
+✅ Remove from wishlist
+✅ Wishlist icon updates in Navbar
+
+🛍️ Product Listing
+✅ All products fetched via Fake Store API
+✅ Card layout with image, title, price, size, and category
+✅ Sorting: Low to High / High to Low
+✅ Product detail page: Shows individual product info including sizes
+✅ Proceed to Checkout button redirects to checkout page
+
+📦 Product Details
+✅ Dynamic route rendering for each product
+✅ Fetched using product ID from API
+
+🔄 Filters and Sorting
+✅ Price-based sorting: Low ➡️ High, High ➡️ Low
+✅ Filter and sort components included in Product page
